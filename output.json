@@ -1,0 +1,32 @@
+{
+  "extracted": {
+    "emails": [
+      "el***@gmail.com",
+      "el***@andela.co.rw"
+    ],
+    "urls": [
+      "https://app.clickup.com/12345678/home",
+      "https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUvWxYz/edit",
+      "http://intranet.company.net:8080/status"
+    ],
+    "phoneNumbers": [
+      "***-***-4567",
+      "***-***-3456",
+      "***-***-8456",
+      "***-***-6789",
+      "***-***-4567"
+    ],
+    "hashtags": [
+      "#48291",
+      "#Q4Planning",
+      "#RemoteWork",
+      "#RwandaTech",
+      "#ALX_Assignment"
+    ],
+    "currency": [
+      "$1,245.80",
+      "€847,25",
+      "£549.99"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+Subject: Meeting reminder & invoice #48291
+
+Hi team,
+
+Please join the call tomorrow at 2:30 PM or 14:30 if you're in Europe.
+My email is elvis.kigali@gmail.com
+You can also reach me at elvis.muhire@andela.co.rw
+
+Project dashboard: https://app.clickup.com/12345678/home
+Documentation: https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUvWxYz/edit
+Old link: http://intranet.company.net:8080/status
+
+Call me if urgent:
++250 788 123 456
+(250) 788-456-789
+0788 456 789
++1 (555) 123-4567
+
+Payment due: $1,245.80     €847,25     £549.99
+
+Hashtags: #Q4Planning #RemoteWork #RwandaTech #ALX_Assignment
+
+Malicious-looking junk (should be blocked):
+javascript:alert(1)
+data:text/html,<script>alert('xss')</script>
+http://fake@bank.com
